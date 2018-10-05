@@ -18,7 +18,7 @@ Similar to Cell, it is used for situations where its hard or impossible to satis
 RefCell enforces the RWLock pattern at runtime. Ensures that there are never any immutable borrows active  when a mutable borrow is active. 
 
 **Box**
-??? Sti
+??? Still looking at .. 
 
 Rc vs Arc:
 > Rc is the bare-bone reference-counting pointer: cloning it just increments a counter, and when the last Rc pointing to a particular piece of data is dropped, the counter falls down to 0 and that piece of data is dropped too.
